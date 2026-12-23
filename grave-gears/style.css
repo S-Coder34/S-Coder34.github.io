@@ -6,3 +6,5 @@ header{background:linear-gradient(#4a1f3d,#160d20)}header .in{display:flex;flex-
 .t{flex:1 1 340px}.p{display:flex;gap:14px;flex:1 1 300px;justify-content:center}.p img{width:46%;max-width:230px;height:auto;border-radius:20px;border:2px solid #c99a3c}
 main p,main li{max-width:68ch}nav a{margin-right:18px}footer{padding-top:40px;padding-bottom:50px;color:#b9a9c6}
 .doc{padding-top:36px}.doc h1{font-size:36px}
+
+.cover{display:block;width:100%;height:auto;max-height:70vh;object-fit:cover}header .in{display:block}.shots{display:flex;gap:14px;margin:26px 0}.shots img{flex:1;width:33%;height:auto;min-width:0;max-width:300px;border-radius:18px;border:2px solid #c99a3c}
