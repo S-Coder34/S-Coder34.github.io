@@ -8,3 +8,5 @@ main p,main li{max-width:68ch}nav a{margin-right:18px}footer{padding-top:40px;pa
 .doc{padding-top:36px}.doc h1{font-size:36px}
 
 .cover{display:block;width:100%;height:auto;max-height:70vh;object-fit:cover}header .in{display:block}.shots{display:flex;gap:14px;margin:26px 0}.shots img{flex:1;width:33%;height:auto;min-width:0;max-width:300px;border-radius:18px;border:2px solid #c99a3c}
+
+a.get{display:inline-block;margin:14px 0 6px;padding:14px 28px;min-height:48px;border-radius:12px;background:#f2b632;color:#23130a;font-weight:700;font-size:18px;text-decoration:none}a.get:hover{background:#ffcb55}a.get:focus-visible{outline:3px solid #fff;outline-offset:3px}.sub{display:block;margin-bottom:12px;font-size:14px;opacity:.85}
